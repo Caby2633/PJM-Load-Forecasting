@@ -1,0 +1,3 @@
+# Data preparation / 数据获取
+
+PJM source: [Hourly Load: Estimated](https://dataminer2.pjm.com/feed/hrl_load_estimated/definition). Select PJME. Export each calendar year (EPT) from January 1 00:00 to December 31 23:45 for 2021 through 2025. Save as `data/raw/PJME_2021.csv` through `data/raw/PJME_2025.csv`. The scripts expect UTC and EPT timestamps, load area and estimated hourly load columns from the official export. Run `src/check_data.py` and `src/preprocess.py` from the repository root. Do not upload raw or processed data or related output without permission. See the provider's current terms. This repository contains no actual dataset.
